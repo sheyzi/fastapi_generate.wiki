@@ -8,3 +8,6 @@ This is a template for FastAPI that comes with authentication preconfigured.
 - PostgreSQL
 - SQLAlchemy
 - Alembic
+
+# Use the template
+- Getting Started
