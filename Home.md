@@ -10,4 +10,4 @@ This is a template for FastAPI that comes with authentication preconfigured.
 - Alembic
 
 # Use the template
-- Getting Started
+- [Getting Started]('https://github.com/sheyzi/fastapi_auth/wiki/Getting-Started')
