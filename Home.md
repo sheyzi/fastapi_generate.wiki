@@ -1,1 +1,10 @@
-Welcome to the fastapi_auth wiki!
+# FastAPI Auth Starter Project
+
+This is a template for FastAPI that comes with authentication preconfigured.
+
+### Technology used
+
+- FastAPI
+- PostgreSQL
+- SQLAlchemy
+- Alembic
